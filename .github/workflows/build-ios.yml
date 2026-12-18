@@ -109,16 +109,19 @@ jobs:
           PY
           fi
           python3 - <<'PY'
+          import os
           path = "export_presets.cfg"
           text = open(path, encoding="utf-8").read()
           lines = []
           for line in text.splitlines():
               if line.startswith("application/export_method="):
                   line = 'application/export_method="debug"'
+              elif line.startswith("application/app_store_team_id=") and not os.environ.get("TEAM_ID", "").strip():
+                  line = 'application/app_store_team_id=""'
               lines.append(line)
           open(path, "w", encoding="utf-8").write("\n".join(lines) + "\n")
           PY
-          "$PWD/godot/Godot.app/Contents/MacOS/Godot" --headless --path . --export-release "iOS" build/ios/MICROVERSE.xcodeproj
+          "$PWD/godot/Godot.app/Contents/MacOS/Godot" --headless --path . --export-debug "iOS" build/ios/MICROVERSE.xcodeproj
 
       - name: Import signing
         if: steps.signing.outputs.configured == 'true'
