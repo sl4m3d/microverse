@@ -5,6 +5,8 @@
 - Build backend: GitHub Actions macOS arm64 runner
 - Workflow: https://github.com/sl4m3d/microverse/actions/workflows/build-ios.yml
 - Latest workflow run: https://github.com/sl4m3d/microverse/actions/runs/50344509619
+- Missing-signing verification run: https://github.com/sl4m3d/microverse/actions/runs/50345385691
+- Missing-signing verification result: success; signing/export/archive stages correctly skipped
 - Local validation: passed
 - Automated tests: passed, 0 failures
 - Windows iOS Xcode export: passed
