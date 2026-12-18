@@ -74,6 +74,7 @@ jobs:
           grep -q 'platform="iOS"' export_presets.cfg
 
       - name: Export iOS Xcode project
+        if: steps.signing.outputs.configured == 'true'
         env:
           BUNDLE_ID: ${{ secrets.IOS_BUNDLE_ID }}
           TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
@@ -205,14 +206,6 @@ jobs:
           echo "The Xcode project was exported, but no signed IPA was created." >> "$GITHUB_STEP_SUMMARY"
           echo "Missing secrets: $MISSING" >> "$GITHUB_STEP_SUMMARY"
           echo "Required: APPLE_TEAM_ID, IOS_BUNDLE_ID, IOS_P12_BASE64, IOS_P12_PASSWORD, IOS_PROVISION_PROFILE_BASE64." >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Upload unsigned Xcode project
-        if: steps.signing.outputs.configured != 'true'
-        uses: actions/upload-artifact@v4
-        with:
-          name: MICROVERSE-iOS-Xcode
-          path: build/ios/MICROVERSE.xcodeproj
-          if-no-files-found: error
 
       - name: Upload build diagnostics on failure
         if: failure()

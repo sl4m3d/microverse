@@ -11,16 +11,17 @@
 - PASS: All res:// references resolve
 - PASS: Godot editor validation
 - PASS: Automated headless tests
-- PASS: iOS Xcode project export
+- PASS: Windows iOS Xcode project export
+- PASS: macOS workflow dependencies and project validation reach export stage
 
 ## Critical errors
 - None
 
 ## Environment
 - Godot: 4.8 bundled executable available
-- Matching Godot 4.8 iOS export templates: installed
-- Git: installed; repository initialized on main and synchronized with origin/main
-- GitHub CLI: authenticated as sl4m3d with repo and workflow scopes
-- GitHub remote: https://github.com/sl4m3d/microverse.git; initial commit 027a6327318be5f58e7d243031ebdc6ef65374eb pushed and verified
+- Git: installed and synchronized
+- GitHub CLI: authenticated as sl4m3d with repo/workflow scopes
+- macOS workflow: https://github.com/sl4m3d/microverse/actions/runs/50344509619
 - macOS/Xcode: not available on this Windows environment
 - Signed IPA: not generated locally
+- Remaining external blocker: Apple Team ID, P12 certificate/password, provisioning profile, and IOS_BUNDLE_ID GitHub Secrets

@@ -1,0 +1,21 @@
+# MICROVERSE Final Build Report
+
+- Build date: 2026-12-18
+- Godot version: 4.8.stable.official
+- Build backend: GitHub Actions macOS arm64 runner
+- Workflow: https://github.com/sl4m3d/microverse/actions/workflows/build-ios.yml
+- Latest workflow run: https://github.com/sl4m3d/microverse/actions/runs/50344509619
+- Local validation: passed
+- Automated tests: passed, 0 failures
+- Windows iOS Xcode export: passed
+- macOS export-stage repair iterations: 5
+- Final macOS result: failed because Apple signing credentials are not configured and no Apple account/provisioning profile is available
+- IPA path: not created
+- IPA checksum: not available
+- Signing status: unsigned/incomplete
+- Missing secrets:
+  - `APPLE_TEAM_ID`
+  - `IOS_BUNDLE_ID`
+  - `IOS_P12_BASE64`
+  - `IOS_P12_PASSWORD`
+  - `IOS_PROVISION_PROFILE_BASE64`

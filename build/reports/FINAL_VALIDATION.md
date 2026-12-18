@@ -33,5 +33,8 @@ Validated from the permanent project directory `C:\Users\leont\Documents\MICROVE
 - macOS and Xcode are not installed on this Windows machine.
 - Apple Team ID, distribution certificate/password, and provisioning profile are not configured.
 - No Xcode archive or signed installable IPA exists.
+- Latest macOS GitHub Actions run `50344509619` failed at signed/export processing because Apple signing credentials and accounts are absent. The run did not produce an IPA.
+- A five-attempt export-stage repair loop stopped at the configured retry limit.
+- Required Apple secrets: `APPLE_TEAM_ID`, `IOS_BUNDLE_ID`, `IOS_P12_BASE64`, `IOS_P12_PASSWORD`, `IOS_PROVISION_PROFILE_BASE64`.
 
 The GitHub Actions workflow can run after a workflow dispatch or version tag. A signed IPA still requires the Apple signing secrets listed above.
