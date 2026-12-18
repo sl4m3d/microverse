@@ -24,7 +24,7 @@ jobs:
           curl -L --fail -o godot.zip "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.arm64.zip"
           unzip -q godot.zip -d godot
           chmod +x godot/Godot.app/Contents/MacOS/Godot
-          echo "$PWD/godot/Godot.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
+          echo "GODOT_BIN=$PWD/godot/Godot.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
 
       - name: Install matching export templates
         run: |
