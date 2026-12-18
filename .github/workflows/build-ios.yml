@@ -108,6 +108,16 @@ jobs:
           open(path, "w", encoding="utf-8").write("\n".join(lines) + "\n")
           PY
           fi
+          python3 - <<'PY'
+          path = "export_presets.cfg"
+          text = open(path, encoding="utf-8").read()
+          lines = []
+          for line in text.splitlines():
+              if line.startswith("application/export_method="):
+                  line = 'application/export_method="debug"'
+              lines.append(line)
+          open(path, "w", encoding="utf-8").write("\n".join(lines) + "\n")
+          PY
           "$PWD/godot/Godot.app/Contents/MacOS/Godot" --headless --path . --export-release "iOS" build/ios/MICROVERSE.xcodeproj
 
       - name: Import signing
