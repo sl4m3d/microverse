@@ -23,9 +23,9 @@ Validated from the permanent project directory `C:\Users\leont\Documents\MICROVE
 - Git repository initialized on `main`.
 - `origin`: `https://github.com/sl4m3d/microverse.git`.
 - Remote inspected through GitHub: empty repository, default branch `main`.
-- GitHub CLI device authentication: initiated and awaiting user completion.
-- The user has authorized the initial push, but the latest `gh auth status` reports that no account is authenticated.
-- No local commit or push has been made; GitHub authentication is the remaining synchronization blocker.
+- GitHub CLI authenticated as `sl4m3d` with `repo` and `workflow` scopes.
+- Initial push authorized by the user and completed: commit `027a6327318be5f58e7d243031ebdc6ef65374eb` on `origin/main`.
+- Remote commit was verified to match local `HEAD`; working tree was clean after push.
 - Dependency installer passed after verification of the Godot 4.8 executable metadata. PowerShell syntax checks passed for the installer, project validator, and IPA build controller.
 
 ## iOS limitations
@@ -34,4 +34,4 @@ Validated from the permanent project directory `C:\Users\leont\Documents\MICROVE
 - Apple Team ID, distribution certificate/password, and provisioning profile are not configured.
 - No Xcode archive or signed installable IPA exists.
 
-The GitHub Actions workflow can build and sign after GitHub authentication and Apple signing secrets are available; initial-push authorization has already been granted.
+The GitHub Actions workflow can run after a workflow dispatch or version tag. A signed IPA still requires the Apple signing secrets listed above.
