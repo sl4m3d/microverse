@@ -117,7 +117,7 @@ jobs:
               if line.startswith("application/export_method="):
                   line = 'application/export_method="debug"'
               elif line.startswith("application/app_store_team_id=") and not os.environ.get("TEAM_ID", "").strip():
-                  line = 'application/app_store_team_id=""'
+                  line = 'application/app_store_team_id="PLACEHOLDER"'
               lines.append(line)
           open(path, "w", encoding="utf-8").write("\n".join(lines) + "\n")
           PY
