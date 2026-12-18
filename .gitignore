@@ -1,0 +1,16 @@
+.godot/
+build/*
+!build/reports/
+!build/reports/*.md
+*.tmp
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.key
+*.pem
+*.cer
+*.p8
+tools/godot/*.exe
+tools/godot/*.zip

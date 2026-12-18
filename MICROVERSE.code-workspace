@@ -1,0 +1,32 @@
+{
+  "folders": [
+    {
+      "name": "MICROVERSE",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "godotTools.editorPath.godot4": "C:\\Users\\leont\\Documents\\MICROVERSE\\tools\\godot\\Godot_v4.8-stable_win64.exe",
+    "microverse.godotExecutable": "tools/godot/Godot_v4.8-stable_win64.exe",
+    "editor.formatOnSave": true,
+    "files.trimTrailingWhitespace": true,
+    "files.associations": {
+      "*.gd": "gdscript"
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "git.autofetch": true,
+    "search.exclude": {
+      ".godot/": true,
+      "build/": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "geequlim.godot-tools",
+      "GitHub.copilot",
+      "GitHub.copilot-chat",
+      "EditorConfig.EditorConfig",
+      "eamodio.gitlens"
+    ]
+  }
+}

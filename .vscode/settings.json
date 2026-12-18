@@ -1,0 +1,15 @@
+{
+  "godotTools.editorPath.godot4": "${env:GODOT4_EXECUTABLE}",
+  "microverse.godotExecutable": "tools/godot/Godot_v4.8-stable_win64.exe",
+  "files.associations": {
+    "*.gd": "gdscript"
+  },
+  "editor.formatOnSave": true,
+  "files.trimTrailingWhitespace": true,
+  "git.autofetch": true,
+  "search.exclude": {
+    ".godot/": true,
+    "build/": true
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}

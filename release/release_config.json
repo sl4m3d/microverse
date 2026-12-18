@@ -1,0 +1,11 @@
+{
+  "app_name": "MICROVERSE",
+  "version": "1.0.0",
+  "build_number": 1,
+  "bundle_identifier": "com.example.microverse",
+  "minimum_ios_version": "14.0",
+  "supported_orientations": ["Landscape Left", "Landscape Right"],
+  "targeted_device_family": 2,
+  "app_icon": "res://assets/branding/icon.svg",
+  "launch_screen": "res://assets/branding/icon.svg"
+}
